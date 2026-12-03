@@ -33,6 +33,8 @@ based in the são francisco valley · [realsnywy.github.io](https://realsnywy.gi
 ![git](https://img.shields.io/badge/git-85ffc7?style=flat-square&logo=git&logoColor=15181D)
 ![github](https://img.shields.io/badge/github-85ffc7?style=flat-square&logo=github&logoColor=15181D)
 ![vscodium](https://img.shields.io/badge/vscodium-85ffc7?style=flat-square&logo=vscodium&logoColor=15181D)
+![android studio](https://img.shields.io/badge/android%20studio-85ffc7?style=flat-square&logo=androidstudio&logoColor=15181D)
+![intellij](https://img.shields.io/badge/intellij-85ffc7?style=flat-square&logo=intellijidea&logoColor=15181D)
 ![gnu nano](https://img.shields.io/badge/nano-85ffc7?style=flat-square&logo=gnu&logoColor=15181D)
 ![cachyos](https://img.shields.io/badge/cachyos-85ffc7?style=flat-square&logo=archlinux&logoColor=15181D)
 ![obsidian](https://img.shields.io/badge/obsidian-85ffc7?style=flat-square&logo=obsidian&logoColor=15181D)
