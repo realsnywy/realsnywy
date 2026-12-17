@@ -49,13 +49,16 @@ based in the são francisco valley · [realsnywy.github.io](https://realsnywy.gi
 **stats & what's on loop**
 
 <p>
-  <img height="150" src="https://github-stats-extended.vercel.app/api?username=realsnywy&show_icons=true&title_color=85FFC7&icon_color=297373&text_color=ffffff&bg_color=0d1117&hide_border=true&height=150" />
-  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=realsnywy&layout=compact&title_color=85FFC7&icon_color=297373&text_color=ffffff&bg_color=0d1117&hide_border=true&height=150" />
+  <img height="150" alt="Sny's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=realsnywy&show_icons=true&title_color=85FFC7&icon_color=297373&text_color=ffffff&bg_color=0d1117&hide_border=true&height=150" />
+  <img height="150" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=realsnywy&layout=compact&title_color=85FFC7&icon_color=297373&text_color=ffffff&bg_color=0d1117&hide_border=true&height=150" />
 </p>
 
 <p>
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=snyverbr&count=1&unique=false" />
-  <img src="https://discord-readme-badge.vercel.app/api?id=272796106595893249" />
+  <a href="https://www.last.fm/user/Snywy"><img height="130" alt="Last.fm recently played" src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Snywy&count=1&theme=transparent&text_color=ffffff&artist_color=85FFC7&accent_color=85FFC7&loved_color=85FFC7&logo_color=297373&meta_color=297373&stats=compact&loved=title" /></a>
+  <!--
+  <a href="https://open.spotify.com/user/snyverbr"><img height="130" alt="Spotify recently played" src="https://spotify-recently-played-readme.vercel.app/api?user=snyverbr&count=1&unique=false" /></a>
+  -->
+  <a href="https://discord.com/users/272796106595893249"><img height="130" alt="Discord status" src="https://discord-readme-badge.vercel.app/api?id=272796106595893249" /></a>
 </p>
 
 ---
